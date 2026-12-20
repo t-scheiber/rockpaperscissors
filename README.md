@@ -22,9 +22,9 @@ I trained the model myself in Google's Teachable Machine. It is an image classif
 
 ## Stack
 
-- Next.js 16.4 with the App Router, React 19.3, TypeScript 6.0
+- Next.js 16.5 with the App Router, React 19.3, TypeScript 6.0
 - Tailwind CSS 4.3, Radix UI, lucide-react
-- next-intl 4.15 for English and German, with routing in `i18n/routing.ts` and texts in `dictionaries/`
+- next-intl 4.17 for English and German, with routing in `i18n/routing.ts` and texts in `dictionaries/`
 - TensorFlow.js 4.22 and react-webcam
 - Vercel Speed Insights, loaded in the root layout
 
