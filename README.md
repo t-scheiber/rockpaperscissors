@@ -63,4 +63,4 @@ The tests cover the game rules, keyboard handling, image preprocessing for the m
 - `lib/teachableModel.ts` loads the model and runs a prediction.
 - `public/AI/` holds the model the app serves. `AI/` holds a second export from two days later (`AI/metadata.json` is dated 2024-03-14, `public/AI/metadata.json` 2024-03-12) with different weights. The app does not load it.
 - `Trainingsdaten_AI_Modell/` has the training images.
-- `.github/renovate/` and `renovate.json` configure automated dependency updates.
+- GitHub Dependabot alerts flag known dependency vulnerabilities.
